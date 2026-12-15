@@ -121,6 +121,3 @@ Never commit real API keys or access tokens. Pipeline operations require appropr
 
 The application runs locally and is being prepared for Vercel deployment. The Databricks pipeline remains a separate service. Pipeline endpoints currently need access controls before they are exposed publicly.
 
-## Acknowledgment
-
-This project was built while following a retail sales forecasting tutorial by [AaiTech - Sandesh Hase](https://youtube.com/@sandesh-hase?si=oaopw_Sq6xZKDsca), and adapted to use Groq for its generative AI features.
